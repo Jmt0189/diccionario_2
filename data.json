@@ -1,0 +1,1083 @@
+[
+  {
+    "name": "100 Continue",
+    "description": "El servidor ha recibido los encabezados de la solicitud y el cliente debe proceder a enviar el cuerpo de la solicitud.",
+    "type": "http"
+  },
+  {
+    "name": "101 Switching Protocols",
+    "description": "El servidor acepta cambiar el protocolo solicitado por el cliente mediante el encabezado Upgrade.",
+    "type": "http"
+  },
+  {
+    "name": "200 OK",
+    "description": "La solicitud ha tenido éxito. El significado exacto depende del método HTTP utilizado.",
+    "type": "http"
+  },
+  {
+    "name": "201 Created",
+    "description": "La solicitud ha tenido éxito y se ha creado un nuevo recurso como resultado.",
+    "type": "http"
+  },
+  {
+    "name": "202 Accepted",
+    "description": "La solicitud ha sido recibida pero aún no se ha actuado sobre ella. Es intencional y no compromete nada.",
+    "type": "http"
+  },
+  {
+    "name": "204 No Content",
+    "description": "La solicitud ha tenido éxito pero no hay contenido para enviar en la respuesta.",
+    "type": "http"
+  },
+  {
+    "name": "301 Moved Permanently",
+    "description": "El recurso solicitado ha sido movido permanentemente a una nueva URL proporcionada en la respuesta.",
+    "type": "http"
+  },
+  {
+    "name": "302 Found",
+    "description": "El recurso solicitado reside temporalmente bajo una URI diferente.",
+    "type": "http"
+  },
+  {
+    "name": "304 Not Modified",
+    "description": "Indica que el recurso no ha sido modificado desde la última solicitud y puede usarse la versión en caché.",
+    "type": "http"
+  },
+  {
+    "name": "400 Bad Request",
+    "description": "El servidor no puede procesar la solicitud debido a un error del cliente (sintaxis inválida, solicitud malformada).",
+    "type": "http"
+  },
+  {
+    "name": "401 Unauthorized",
+    "description": "La solicitud requiere autenticación del usuario. El cliente debe proporcionar credenciales válidas.",
+    "type": "http"
+  },
+  {
+    "name": "403 Forbidden",
+    "description": "El servidor entiende la solicitud pero se niega a autorizarla. El cliente no tiene permisos.",
+    "type": "http"
+  },
+  {
+    "name": "404 Not Found",
+    "description": "El servidor no puede encontrar el recurso solicitado. Es uno de los códigos más conocidos de la web.",
+    "type": "http"
+  },
+  {
+    "name": "405 Method Not Allowed",
+    "description": "El método HTTP utilizado no está permitido para el recurso solicitado.",
+    "type": "http"
+  },
+  {
+    "name": "408 Request Timeout",
+    "description": "El servidor agotó el tiempo de espera para la solicitud del cliente.",
+    "type": "http"
+  },
+  {
+    "name": "409 Conflict",
+    "description": "La solicitud no pudo completarse debido a un conflicto con el estado actual del recurso.",
+    "type": "http"
+  },
+  {
+    "name": "410 Gone",
+    "description": "El recurso solicitado ya no está disponible en el servidor y no se conoce ninguna dirección de reenvío.",
+    "type": "http"
+  },
+  {
+    "name": "413 Payload Too Large",
+    "description": "La entidad de solicitud es más grande de lo que el servidor está dispuesto o puede procesar.",
+    "type": "http"
+  },
+  {
+    "name": "414 URI Too Long",
+    "description": "La URI solicitada por el cliente es más larga de lo que el servidor está dispuesto a interpretar.",
+    "type": "http"
+  },
+  {
+    "name": "415 Unsupported Media Type",
+    "description": "El servidor se niega a aceptar la solicitud porque el formato del payload no es compatible.",
+    "type": "http"
+  },
+  {
+    "name": "429 Too Many Requests",
+    "description": "El usuario ha enviado demasiadas solicitudes en un período de tiempo dado (rate limiting).",
+    "type": "http"
+  },
+  {
+    "name": "500 Internal Server Error",
+    "description": "El servidor encontró una condición inesperada que le impidió cumplir con la solicitud.",
+    "type": "http"
+  },
+  {
+    "name": "501 Not Implemented",
+    "description": "El servidor no admite la funcionalidad requerida para cumplir con la solicitud.",
+    "type": "http"
+  },
+  {
+    "name": "502 Bad Gateway",
+    "description": "El servidor, actuando como gateway o proxy, recibió una respuesta inválida del servidor upstream.",
+    "type": "http"
+  },
+  {
+    "name": "503 Service Unavailable",
+    "description": "El servidor no está listo para manejar la solicitud, generalmente por mantenimiento o sobrecarga.",
+    "type": "http"
+  },
+  {
+    "name": "504 Gateway Timeout",
+    "description": "El servidor, actuando como gateway, no recibió una respuesta a tiempo del servidor upstream.",
+    "type": "http"
+  },
+  {
+    "name": "API",
+    "description": "Application Programming Interface - Conjunto de definiciones y protocolos que permite la comunicación entre diferentes aplicaciones de software.",
+    "type": "tech"
+  },
+  {
+    "name": "REST",
+    "description": "Representational State Transfer - Estilo de arquitectura de software para sistemas distribuidos, especialmente servicios web.",
+    "type": "tech"
+  },
+  {
+    "name": "JSON",
+    "description": "JavaScript Object Notation - Formato ligero de intercambio de datos, fácil de leer y escribir para humanos y máquinas.",
+    "type": "tech"
+  },
+  {
+    "name": "HTML",
+    "description": "HyperText Markup Language - Lenguaje de marcado estándar para crear páginas web y aplicaciones web.",
+    "type": "tech"
+  },
+  {
+    "name": "CSS",
+    "description": "Cascading Style Sheets - Lenguaje de diseño usado para describir la presentación de documentos HTML.",
+    "type": "tech"
+  },
+  {
+    "name": "JavaScript",
+    "description": "Lenguaje de programación interpretado, orientado a objetos, usado principalmente en desarrollo web para crear contenido dinámico.",
+    "type": "tech"
+  },
+  {
+    "name": "TypeScript",
+    "description": "Superconjunto de JavaScript que añade tipos estáticos opcionales, desarrollado por Microsoft.",
+    "type": "tech"
+  },
+  {
+    "name": "React",
+    "description": "Biblioteca de JavaScript para construir interfaces de usuario, especialmente aplicaciones de una sola página.",
+    "type": "tech"
+  },
+  {
+    "name": "Vue.js",
+    "description": "Framework progresivo de JavaScript para construir interfaces de usuario y aplicaciones de una sola página.",
+    "type": "tech"
+  },
+  {
+    "name": "Angular",
+    "description": "Plataforma y framework de desarrollo web basado en TypeScript, mantenido por Google.",
+    "type": "tech"
+  },
+  {
+    "name": "Node.js",
+    "description": "Entorno de ejecución de JavaScript del lado del servidor, construido sobre el motor V8 de Chrome.",
+    "type": "tech"
+  },
+  {
+    "name": "npm",
+    "description": "Node Package Manager - Gestor de paquetes por defecto para Node.js, con el registro de software más grande del mundo.",
+    "type": "tech"
+  },
+  {
+    "name": "Git",
+    "description": "Sistema de control de versiones distribuido para rastrear cambios en código fuente durante el desarrollo de software.",
+    "type": "tech"
+  },
+  {
+    "name": "GitHub",
+    "description": "Plataforma de alojamiento de código que utiliza Git, ofrece control de versiones y colaboración.",
+    "type": "tech"
+  },
+  {
+    "name": "Docker",
+    "description": "Plataforma para desarrollar, enviar y ejecutar aplicaciones en contenedores aislados.",
+    "type": "tech"
+  },
+  {
+    "name": "Kubernetes",
+    "description": "Sistema de código abierto para automatizar el despliegue, escalado y gestión de aplicaciones en contenedores.",
+    "type": "tech"
+  },
+  {
+    "name": "SQL",
+    "description": "Structured Query Language - Lenguaje estándar para gestionar y manipular bases de datos relacionales.",
+    "type": "tech"
+  },
+  {
+    "name": "NoSQL",
+    "description": "Categoría de sistemas de gestión de bases de datos que no utilizan el modelo relacional tradicional.",
+    "type": "tech"
+  },
+  {
+    "name": "MongoDB",
+    "description": "Base de datos NoSQL orientada a documentos, que almacena datos en formato similar a JSON.",
+    "type": "tech"
+  },
+  {
+    "name": "PostgreSQL",
+    "description": "Sistema de gestión de bases de datos relacional y objeto-relacional de código abierto.",
+    "type": "tech"
+  },
+  {
+    "name": "MySQL",
+    "description": "Sistema de gestión de bases de datos relacional de código abierto, muy popular en aplicaciones web.",
+    "type": "tech"
+  },
+  {
+    "name": "Redis",
+    "description": "Almacén de estructura de datos en memoria, usado como base de datos, caché y broker de mensajes.",
+    "type": "tech"
+  },
+  {
+    "name": "GraphQL",
+    "description": "Lenguaje de consulta para APIs que permite a los clientes solicitar exactamente los datos que necesitan.",
+    "type": "tech"
+  },
+  {
+    "name": "WebSocket",
+    "description": "Protocolo de comunicación que proporciona canales de comunicación bidireccional full-duplex sobre una conexión TCP.",
+    "type": "tech"
+  },
+  {
+    "name": "JWT",
+    "description": "JSON Web Token - Estándar abierto para crear tokens de acceso que permiten la autenticación y autorización.",
+    "type": "tech"
+  },
+  {
+    "name": "OAuth",
+    "description": "Protocolo de autorización que permite a aplicaciones de terceros acceso limitado a servicios HTTP.",
+    "type": "tech"
+  },
+  {
+    "name": "SSL/TLS",
+    "description": "Protocolos criptográficos que proporcionan comunicaciones seguras a través de una red.",
+    "type": "tech"
+  },
+  {
+    "name": "HTTPS",
+    "description": "HTTP Secure - Versión segura de HTTP que utiliza SSL/TLS para cifrar la comunicación.",
+    "type": "tech"
+  },
+  {
+    "name": "DNS",
+    "description": "Domain Name System - Sistema jerárquico que traduce nombres de dominio a direcciones IP.",
+    "type": "tech"
+  },
+  {
+    "name": "CDN",
+    "description": "Content Delivery Network - Red de servidores distribuidos que entregan contenido web de manera eficiente.",
+    "type": "tech"
+  },
+  {
+    "name": "CI/CD",
+    "description": "Continuous Integration/Continuous Deployment - Práctica de automatizar la integración y despliegue de código.",
+    "type": "tech"
+  },
+  {
+    "name": "Agile",
+    "description": "Metodología de desarrollo de software iterativa e incremental que promueve la adaptación flexible.",
+    "type": "tech"
+  },
+  {
+    "name": "Scrum",
+    "description": "Marco de trabajo ágil para gestionar proyectos complejos mediante iteraciones cortas llamadas sprints.",
+    "type": "tech"
+  },
+  {
+    "name": "DevOps",
+    "description": "Conjunto de prácticas que combina desarrollo de software y operaciones IT para acortar ciclos de desarrollo.",
+    "type": "tech"
+  },
+  {
+    "name": "Microservicios",
+    "description": "Estilo arquitectónico que estructura una aplicación como colección de servicios pequeños e independientes.",
+    "type": "tech"
+  },
+  {
+    "name": "Monolito",
+    "description": "Arquitectura de software donde toda la aplicación se construye como una unidad única e indivisible.",
+    "type": "tech"
+  },
+  {
+    "name": "Serverless",
+    "description": "Modelo de ejecución donde el proveedor cloud gestiona la infraestructura automáticamente.",
+    "type": "tech"
+  },
+  {
+    "name": "Lambda",
+    "description": "Servicio de computación serverless de AWS que ejecuta código en respuesta a eventos.",
+    "type": "tech"
+  },
+  {
+    "name": "S3",
+    "description": "Simple Storage Service - Servicio de almacenamiento de objetos escalable de Amazon Web Services.",
+    "type": "tech"
+  },
+  {
+    "name": "EC2",
+    "description": "Elastic Compute Cloud - Servicio de computación en la nube de AWS que proporciona capacidad de cómputo.",
+    "type": "tech"
+  },
+  {
+    "name": "Azure",
+    "description": "Plataforma de computación en la nube de Microsoft que ofrece servicios de infraestructura y aplicaciones.",
+    "type": "tech"
+  },
+  {
+    "name": "GCP",
+    "description": "Google Cloud Platform - Suite de servicios de computación en la nube que se ejecuta en la infraestructura de Google.",
+    "type": "tech"
+  },
+  {
+    "name": "Webpack",
+    "description": "Empaquetador de módulos para aplicaciones JavaScript modernas, que procesa y optimiza assets.",
+    "type": "tech"
+  },
+  {
+    "name": "Babel",
+    "description": "Compilador de JavaScript que convierte código moderno a versiones compatibles con navegadores antiguos.",
+    "type": "tech"
+  },
+  {
+    "name": "ESLint",
+    "description": "Herramienta de análisis de código estático para identificar y reportar patrones problemáticos en JavaScript.",
+    "type": "tech"
+  },
+  {
+    "name": "Prettier",
+    "description": "Formateador de código opinado que asegura un estilo consistente en el código.",
+    "type": "tech"
+  },
+  {
+    "name": "Jest",
+    "description": "Framework de testing de JavaScript con enfoque en la simplicidad, creado por Facebook.",
+    "type": "tech"
+  },
+  {
+    "name": "Mocha",
+    "description": "Framework de testing para JavaScript que se ejecuta en Node.js y el navegador.",
+    "type": "tech"
+  },
+  {
+    "name": "Cypress",
+    "description": "Framework de testing end-to-end para aplicaciones web modernas, rápido y confiable.",
+    "type": "tech"
+  },
+  {
+    "name": "Selenium",
+    "description": "Suite de herramientas para automatizar navegadores web, usado principalmente para testing.",
+    "type": "tech"
+  },
+  {
+    "name": "Sass",
+    "description": "Preprocesador de CSS que añade características como variables, anidamiento y mixins.",
+    "type": "tech"
+  },
+  {
+    "name": "Less",
+    "description": "Preprocesador de CSS que extiende el lenguaje con variables, funciones y otras características.",
+    "type": "tech"
+  },
+  {
+    "name": "Tailwind CSS",
+    "description": "Framework CSS utility-first para construir interfaces personalizadas rápidamente.",
+    "type": "tech"
+  },
+  {
+    "name": "Bootstrap",
+    "description": "Framework CSS popular para desarrollar sitios web responsive y mobile-first.",
+    "type": "tech"
+  },
+  {
+    "name": "Material UI",
+    "description": "Biblioteca de componentes React que implementa el diseño Material Design de Google.",
+    "type": "tech"
+  },
+  {
+    "name": "Redux",
+    "description": "Biblioteca de gestión de estado predecible para aplicaciones JavaScript.",
+    "type": "tech"
+  },
+  {
+    "name": "MobX",
+    "description": "Biblioteca simple y escalable de gestión de estado mediante programación reactiva.",
+    "type": "tech"
+  },
+  {
+    "name": "Next.js",
+    "description": "Framework de React para producción con renderizado del lado del servidor y generación de sitios estáticos.",
+    "type": "tech"
+  },
+  {
+    "name": "Nuxt.js",
+    "description": "Framework de Vue.js para crear aplicaciones universales con renderizado del lado del servidor.",
+    "type": "tech"
+  },
+  {
+    "name": "Gatsby",
+    "description": "Framework de React basado en GraphQL para crear sitios web estáticos rápidos.",
+    "type": "tech"
+  },
+  {
+    "name": "Express.js",
+    "description": "Framework web minimalista y flexible para Node.js que proporciona características robustas.",
+    "type": "tech"
+  },
+  {
+    "name": "Django",
+    "description": "Framework web de alto nivel en Python que fomenta el desarrollo rápido y diseño limpio.",
+    "type": "tech"
+  },
+  {
+    "name": "Flask",
+    "description": "Microframework web de Python, ligero y fácil de extender.",
+    "type": "tech"
+  },
+  {
+    "name": "Spring Boot",
+    "description": "Framework de Java que simplifica la creación de aplicaciones basadas en Spring.",
+    "type": "tech"
+  },
+  {
+    "name": "Laravel",
+    "description": "Framework web PHP con sintaxis elegante para desarrollo de aplicaciones web.",
+    "type": "tech"
+  },
+  {
+    "name": "Ruby on Rails",
+    "description": "Framework web escrito en Ruby que sigue el patrón MVC y enfatiza la convención sobre configuración.",
+    "type": "tech"
+  },
+  {
+    "name": "ASP.NET",
+    "description": "Framework de desarrollo web de Microsoft para construir aplicaciones web modernas.",
+    "type": "tech"
+  },
+  {
+    "name": "GraphQL",
+    "description": "Lenguaje de consulta para APIs y runtime para ejecutar esas consultas con datos existentes.",
+    "type": "tech"
+  },
+  {
+    "name": "gRPC",
+    "description": "Framework RPC de alto rendimiento desarrollado por Google que usa Protocol Buffers.",
+    "type": "tech"
+  },
+  {
+    "name": "Protocol Buffers",
+    "description": "Método de serialización de datos estructurados desarrollado por Google.",
+    "type": "tech"
+  },
+  {
+    "name": "Swagger",
+    "description": "Conjunto de herramientas para diseñar, construir, documentar y consumir APIs RESTful.",
+    "type": "tech"
+  },
+  {
+    "name": "Postman",
+    "description": "Plataforma colaborativa para el desarrollo de APIs que simplifica cada paso del ciclo de vida de una API.",
+    "type": "tech"
+  },
+  {
+    "name": "Nginx",
+    "description": "Servidor web de alto rendimiento, también usado como proxy inverso y balanceador de carga.",
+    "type": "tech"
+  },
+  {
+    "name": "Apache",
+    "description": "Servidor web HTTP de código abierto multiplataforma, uno de los más populares del mundo.",
+    "type": "tech"
+  },
+  {
+    "name": "Linux",
+    "description": "Familia de sistemas operativos de código abierto tipo Unix basados en el kernel Linux.",
+    "type": "tech"
+  },
+  {
+    "name": "Ubuntu",
+    "description": "Distribución de Linux basada en Debian, popular en servidores y escritorios.",
+    "type": "tech"
+  },
+  {
+    "name": "Bash",
+    "description": "Shell de Unix y lenguaje de comandos, usado ampliamente en sistemas Linux y macOS.",
+    "type": "tech"
+  },
+  {
+    "name": "Python",
+    "description": "Lenguaje de programación de alto nivel, interpretado, de propósito general con sintaxis clara.",
+    "type": "tech"
+  },
+  {
+    "name": "Java",
+    "description": "Lenguaje de programación orientado a objetos, diseñado para ser independiente de la plataforma.",
+    "type": "tech"
+  },
+  {
+    "name": "C++",
+    "description": "Lenguaje de programación de propósito general que soporta programación procedural y orientada a objetos.",
+    "type": "tech"
+  },
+  {
+    "name": "C#",
+    "description": "Lenguaje de programación orientado a objetos desarrollado por Microsoft para la plataforma .NET.",
+    "type": "tech"
+  },
+  {
+    "name": "Go",
+    "description": "Lenguaje de programación de código abierto desarrollado por Google, conocido por su simplicidad y eficiencia.",
+    "type": "tech"
+  },
+  {
+    "name": "Rust",
+    "description": "Lenguaje de programación de sistemas que enfatiza la seguridad, concurrencia y rendimiento.",
+    "type": "tech"
+  },
+  {
+    "name": "Swift",
+    "description": "Lenguaje de programación desarrollado por Apple para iOS, macOS y otras plataformas.",
+    "type": "tech"
+  },
+  {
+    "name": "Kotlin",
+    "description": "Lenguaje de programación moderno que se ejecuta en la JVM, oficial para desarrollo Android.",
+    "type": "tech"
+  },
+  {
+    "name": "PHP",
+    "description": "Lenguaje de scripting del lado del servidor diseñado especialmente para desarrollo web.",
+    "type": "tech"
+  },
+  {
+    "name": "Ruby",
+    "description": "Lenguaje de programación dinámico, orientado a objetos, con sintaxis elegante y natural.",
+    "type": "tech"
+  },
+  {
+    "name": "Perl",
+    "description": "Lenguaje de programación de alto nivel, interpretado, dinámico, conocido por su capacidad de procesamiento de texto.",
+    "type": "tech"
+  },
+  {
+    "name": "Scala",
+    "description": "Lenguaje de programación que combina programación orientada a objetos y funcional en la JVM.",
+    "type": "tech"
+  },
+  {
+    "name": "Elixir",
+    "description": "Lenguaje funcional, dinámico, diseñado para construir aplicaciones escalables y mantenibles.",
+    "type": "tech"
+  },
+  {
+    "name": "Haskell",
+    "description": "Lenguaje de programación puramente funcional con semántica no estricta y fuerte tipado estático.",
+    "type": "tech"
+  },
+  {
+    "name": "Clojure",
+    "description": "Dialecto moderno de Lisp que se ejecuta en la JVM, enfocado en programación funcional.",
+    "type": "tech"
+  },
+  {
+    "name": "Dart",
+    "description": "Lenguaje de programación optimizado para cliente desarrollado por Google, usado en Flutter.",
+    "type": "tech"
+  },
+  {
+    "name": "Flutter",
+    "description": "Framework de UI de Google para construir aplicaciones nativas compiladas para móvil, web y escritorio.",
+    "type": "tech"
+  },
+  {
+    "name": "React Native",
+    "description": "Framework de Facebook para construir aplicaciones móviles nativas usando React.",
+    "type": "tech"
+  },
+  {
+    "name": "Ionic",
+    "description": "Framework de código abierto para desarrollar aplicaciones móviles híbridas usando tecnologías web.",
+    "type": "tech"
+  },
+  {
+    "name": "Xamarin",
+    "description": "Plataforma de Microsoft para construir aplicaciones móviles nativas usando C# y .NET.",
+    "type": "tech"
+  },
+  {
+    "name": "PWA",
+    "description": "Progressive Web App - Aplicación web que usa capacidades modernas para ofrecer experiencia similar a apps nativas.",
+    "type": "tech"
+  },
+  {
+    "name": "SPA",
+    "description": "Single Page Application - Aplicación web que carga una sola página HTML y actualiza dinámicamente el contenido.",
+    "type": "tech"
+  },
+  {
+    "name": "MVC",
+    "description": "Model-View-Controller - Patrón de diseño que separa aplicaciones en tres componentes interconectados.",
+    "type": "tech"
+  },
+  {
+    "name": "MVVM",
+    "description": "Model-View-ViewModel - Patrón de diseño que facilita la separación del desarrollo de la GUI del código.",
+    "type": "tech"
+  },
+  {
+    "name": "OOP",
+    "description": "Object-Oriented Programming - Paradigma de programación basado en el concepto de objetos.",
+    "type": "tech"
+  },
+  {
+    "name": "FP",
+    "description": "Functional Programming - Paradigma que trata la computación como evaluación de funciones matemáticas.",
+    "type": "tech"
+  },
+  {
+    "name": "TDD",
+    "description": "Test-Driven Development - Metodología donde escribes pruebas antes del código de producción.",
+    "type": "tech"
+  },
+  {
+    "name": "BDD",
+    "description": "Behavior-Driven Development - Extensión de TDD que enfatiza la colaboración entre desarrolladores y negocio.",
+    "type": "tech"
+  },
+  {
+    "name": "DRY",
+    "description": "Don't Repeat Yourself - Principio de desarrollo que busca reducir la repetición de información.",
+    "type": "tech"
+  },
+  {
+    "name": "SOLID",
+    "description": "Cinco principios de diseño orientado a objetos para hacer software más mantenible y escalable.",
+    "type": "tech"
+  },
+  {
+    "name": "KISS",
+    "description": "Keep It Simple, Stupid - Principio de diseño que establece que la simplicidad debe ser objetivo clave.",
+    "type": "tech"
+  },
+  {
+    "name": "YAGNI",
+    "description": "You Aren't Gonna Need It - Principio que dice no agregues funcionalidad hasta que sea necesaria.",
+    "type": "tech"
+  },
+  {
+    "name": "Big O",
+    "description": "Notación matemática que describe el comportamiento límite de una función, usada para analizar algoritmos.",
+    "type": "tech"
+  },
+  {
+    "name": "Hash Table",
+    "description": "Estructura de datos que implementa un array asociativo, mapeando claves a valores.",
+    "type": "tech"
+  },
+  {
+    "name": "Stack",
+    "description": "Estructura de datos lineal que sigue el principio LIFO (Last In, First Out).",
+    "type": "tech"
+  },
+  {
+    "name": "Queue",
+    "description": "Estructura de datos lineal que sigue el principio FIFO (First In, First Out).",
+    "type": "tech"
+  },
+  {
+    "name": "Linked List",
+    "description": "Estructura de datos lineal donde elementos están enlazados usando punteros.",
+    "type": "tech"
+  },
+  {
+    "name": "Binary Tree",
+    "description": "Estructura de datos jerárquica donde cada nodo tiene como máximo dos hijos.",
+    "type": "tech"
+  },
+  {
+    "name": "Graph",
+    "description": "Estructura de datos no lineal que consiste en nodos conectados por aristas.",
+    "type": "tech"
+  },
+  {
+    "name": "Array",
+    "description": "Estructura de datos que almacena elementos del mismo tipo en ubicaciones de memoria contiguas.",
+    "type": "tech"
+  },
+  {
+    "name": "Recursión",
+    "description": "Técnica donde una función se llama a sí misma para resolver un problema dividiéndolo en subproblemas.",
+    "type": "tech"
+  },
+  {
+    "name": "Algoritmo",
+    "description": "Conjunto finito de instrucciones bien definidas para resolver un problema o realizar una tarea.",
+    "type": "tech"
+  },
+  {
+    "name": "Sorting",
+    "description": "Proceso de organizar elementos en un orden particular (ascendente o descendente).",
+    "type": "tech"
+  },
+  {
+    "name": "Searching",
+    "description": "Algoritmo para encontrar un elemento particular en una estructura de datos.",
+    "type": "tech"
+  },
+  {
+    "name": "Cache",
+    "description": "Capa de almacenamiento de datos de alta velocidad que almacena un subconjunto de datos.",
+    "type": "tech"
+  },
+  {
+    "name": "Load Balancer",
+    "description": "Dispositivo que distribuye tráfico de red o aplicaciones entre múltiples servidores.",
+    "type": "tech"
+  },
+  {
+    "name": "Proxy",
+    "description": "Servidor intermediario que separa usuarios finales de los sitios web que navegan.",
+    "type": "tech"
+  },
+  {
+    "name": "VPN",
+    "description": "Virtual Private Network - Crea una conexión segura y encriptada sobre una red menos segura.",
+    "type": "tech"
+  },
+  {
+    "name": "Firewall",
+    "description": "Sistema de seguridad que monitorea y controla el tráfico de red entrante y saliente.",
+    "type": "tech"
+  },
+  {
+    "name": "Encryption",
+    "description": "Proceso de codificar información para que solo partes autorizadas puedan acceder a ella.",
+    "type": "tech"
+  },
+  {
+    "name": "Hashing",
+    "description": "Proceso de convertir datos de cualquier tamaño en un valor de tamaño fijo usando función hash.",
+    "type": "tech"
+  },
+  {
+    "name": "Token",
+    "description": "Objeto que representa el derecho a realizar alguna operación o acceder a recursos.",
+    "type": "tech"
+  },
+  {
+    "name": "Session",
+    "description": "Interacción semi-permanente entre dos o más dispositivos de comunicación.",
+    "type": "tech"
+  },
+  {
+    "name": "Cookie",
+    "description": "Pequeño dato enviado desde un sitio web y almacenado en el navegador del usuario.",
+    "type": "tech"
+  },
+  {
+    "name": "CORS",
+    "description": "Cross-Origin Resource Sharing - Mecanismo que permite que recursos restringidos sean solicitados desde otro dominio.",
+    "type": "tech"
+  },
+  {
+    "name": "XSS",
+    "description": "Cross-Site Scripting - Vulnerabilidad de seguridad que permite inyectar scripts maliciosos en páginas web.",
+    "type": "tech"
+  },
+  {
+    "name": "SQL Injection",
+    "description": "Técnica de inyección de código que explota vulnerabilidades en la capa de base de datos.",
+    "type": "tech"
+  },
+  {
+    "name": "CSRF",
+    "description": "Cross-Site Request Forgery - Ataque que fuerza a un usuario a ejecutar acciones no deseadas en una aplicación web.",
+    "type": "tech"
+  },
+  {
+    "name": "DDoS",
+    "description": "Distributed Denial of Service - Ataque que intenta hacer un recurso no disponible mediante múltiples sistemas.",
+    "type": "tech"
+  },
+  {
+    "name": "Phishing",
+    "description": "Intento fraudulento de obtener información sensible haciéndose pasar por entidad confiable.",
+    "type": "tech"
+  },
+  {
+    "name": "Malware",
+    "description": "Software malicioso diseñado para dañar, explotar o deshabilitar sistemas, redes o dispositivos.",
+    "type": "tech"
+  },
+  {
+    "name": "Ransomware",
+    "description": "Tipo de malware que cifra archivos y demanda pago para descifrarlos.",
+    "type": "tech"
+  },
+  {
+    "name": "Virus",
+    "description": "Programa malicioso que se replica insertándose en otros programas o archivos.",
+    "type": "tech"
+  },
+  {
+    "name": "Trojan",
+    "description": "Malware que se disfraza como software legítimo para engañar a usuarios.",
+    "type": "tech"
+  },
+  {
+    "name": "Worm",
+    "description": "Malware autónomo que se replica para propagarse a otros computadores en una red.",
+    "type": "tech"
+  },
+  {
+    "name": "Spyware",
+    "description": "Software que recopila información sobre usuarios sin su conocimiento.",
+    "type": "tech"
+  },
+  {
+    "name": "Adware",
+    "description": "Software que automáticamente muestra o descarga publicidad cuando el usuario está en línea.",
+    "type": "tech"
+  },
+  {
+    "name": "Machine Learning",
+    "description": "Subcampo de IA que permite a sistemas aprender y mejorar automáticamente desde la experiencia.",
+    "type": "tech"
+  },
+  {
+    "name": "Deep Learning",
+    "description": "Subconjunto de machine learning basado en redes neuronales artificiales con múltiples capas.",
+    "type": "tech"
+  },
+  {
+    "name": "Neural Network",
+    "description": "Sistema de computación inspirado en redes neuronales biológicas que constituyen cerebros animales.",
+    "type": "tech"
+  },
+  {
+    "name": "AI",
+    "description": "Artificial Intelligence - Simulación de procesos de inteligencia humana por sistemas informáticos.",
+    "type": "tech"
+  },
+  {
+    "name": "NLP",
+    "description": "Natural Language Processing - Campo de IA que permite a computadores entender lenguaje humano.",
+    "type": "tech"
+  },
+  {
+    "name": "Computer Vision",
+    "description": "Campo de IA que entrena computadores para interpretar y entender el mundo visual.",
+    "type": "tech"
+  },
+  {
+    "name": "IoT",
+    "description": "Internet of Things - Red de dispositivos físicos conectados que intercambian datos.",
+    "type": "tech"
+  },
+  {
+    "name": "Blockchain",
+    "description": "Sistema de registro distribuido que mantiene una lista creciente de registros llamados bloques.",
+    "type": "tech"
+  },
+  {
+    "name": "Cryptocurrency",
+    "description": "Moneda digital diseñada para trabajar como medio de intercambio usando criptografía.",
+    "type": "tech"
+  },
+  {
+    "name": "Bitcoin",
+    "description": "Primera criptomoneda descentralizada, creada en 2009 por Satoshi Nakamoto.",
+    "type": "tech"
+  },
+  {
+    "name": "Ethereum",
+    "description": "Plataforma blockchain descentralizada que permite crear contratos inteligentes y aplicaciones descentralizadas.",
+    "type": "tech"
+  },
+  {
+    "name": "Smart Contract",
+    "description": "Programa auto-ejecutable almacenado en blockchain que ejecuta términos de un acuerdo.",
+    "type": "tech"
+  },
+  {
+    "name": "NFT",
+    "description": "Non-Fungible Token - Token criptográfico único que representa propiedad de activos digitales.",
+    "type": "tech"
+  },
+  {
+    "name": "Metaverse",
+    "description": "Espacio virtual compartido colectivo, convergencia de realidad física y virtual.",
+    "type": "tech"
+  },
+  {
+    "name": "AR",
+    "description": "Augmented Reality - Tecnología que superpone información digital al mundo real.",
+    "type": "tech"
+  },
+  {
+    "name": "VR",
+    "description": "Virtual Reality - Experiencia simulada que puede ser similar o completamente diferente al mundo real.",
+    "type": "tech"
+  },
+  {
+    "name": "Cloud Computing",
+    "description": "Entrega de servicios de computación a través de internet, incluyendo almacenamiento y procesamiento.",
+    "type": "tech"
+  },
+  {
+    "name": "Edge Computing",
+    "description": "Computación distribuida que acerca procesamiento de datos a la ubicación donde se necesita.",
+    "type": "tech"
+  },
+  {
+    "name": "Quantum Computing",
+    "description": "Tipo de computación que usa fenómenos de mecánica cuántica para procesar información.",
+    "type": "tech"
+  },
+  {
+    "name": "5G",
+    "description": "Quinta generación de tecnología móvil con velocidades más rápidas y menor latencia.",
+    "type": "tech"
+  },
+  {
+    "name": "API Gateway",
+    "description": "Herramienta que actúa como punto de entrada único para un conjunto de microservicios.",
+    "type": "tech"
+  },
+  {
+    "name": "Message Queue",
+    "description": "Sistema que almacena mensajes enviados entre aplicaciones para comunicación asíncrona.",
+    "type": "tech"
+  },
+  {
+    "name": "RabbitMQ",
+    "description": "Broker de mensajes open-source que implementa el protocolo AMQP.",
+    "type": "tech"
+  },
+  {
+    "name": "Kafka",
+    "description": "Plataforma de streaming distribuida para construir pipelines de datos en tiempo real.",
+    "type": "tech"
+  },
+  {
+    "name": "Elasticsearch",
+    "description": "Motor de búsqueda y análisis distribuido, basado en Lucene.",
+    "type": "tech"
+  },
+  {
+    "name": "Kibana",
+    "description": "Herramienta de visualización de datos para Elasticsearch.",
+    "type": "tech"
+  },
+  {
+    "name": "Logstash",
+    "description": "Pipeline de procesamiento de datos del lado del servidor que ingesta, transforma y envía datos.",
+    "type": "tech"
+  },
+  {
+    "name": "Prometheus",
+    "description": "Sistema de monitoreo y alerta de código abierto diseñado para confiabilidad.",
+    "type": "tech"
+  },
+  {
+    "name": "Grafana",
+    "description": "Plataforma de análisis y monitoreo de código abierto para visualizar métricas.",
+    "type": "tech"
+  },
+  {
+    "name": "Jenkins",
+    "description": "Servidor de automatización open-source que ayuda a automatizar partes del desarrollo de software.",
+    "type": "tech"
+  },
+  {
+    "name": "Travis CI",
+    "description": "Servicio de integración continua distribuido usado para construir y testear proyectos en GitHub.",
+    "type": "tech"
+  },
+  {
+    "name": "CircleCI",
+    "description": "Plataforma de integración y entrega continua que automatiza el proceso de desarrollo.",
+    "type": "tech"
+  },
+  {
+    "name": "GitHub Actions",
+    "description": "Plataforma de automatización CI/CD integrada en GitHub.",
+    "type": "tech"
+  },
+  {
+    "name": "GitLab",
+    "description": "Plataforma DevOps completa que proporciona un repositorio Git con CI/CD integrado.",
+    "type": "tech"
+  },
+  {
+    "name": "Bitbucket",
+    "description": "Servicio de alojamiento de repositorios Git de Atlassian con integración con Jira.",
+    "type": "tech"
+  },
+  {
+    "name": "Jira",
+    "description": "Software de seguimiento de incidencias y proyectos desarrollado por Atlassian.",
+    "type": "tech"
+  },
+  {
+    "name": "Confluence",
+    "description": "Software de colaboración de equipo desarrollado por Atlassian.",
+    "type": "tech"
+  },
+  {
+    "name": "Slack",
+    "description": "Plataforma de comunicación empresarial que ofrece chat, videollamadas y compartir archivos.",
+    "type": "tech"
+  },
+  {
+    "name": "Discord",
+    "description": "Plataforma de comunicación para comunidades con chat de voz, video y texto.",
+    "type": "tech"
+  },
+  {
+    "name": "Zoom",
+    "description": "Plataforma de videoconferencia basada en la nube para reuniones virtuales.",
+    "type": "tech"
+  },
+  {
+    "name": "Figma",
+    "description": "Herramienta de diseño de interfaces basada en la web con capacidades colaborativas.",
+    "type": "tech"
+  },
+  {
+    "name": "Sketch",
+    "description": "Herramienta de diseño digital para macOS enfocada en diseño de interfaces.",
+    "type": "tech"
+  },
+  {
+    "name": "Adobe XD",
+    "description": "Herramienta de diseño y prototipado de experiencias de usuario de Adobe.",
+    "type": "tech"
+  },
+  {
+    "name": "Photoshop",
+    "description": "Editor de gráficos rasterizados desarrollado por Adobe, estándar de la industria.",
+    "type": "tech"
+  },
+  {
+    "name": "Illustrator",
+    "description": "Editor de gráficos vectoriales desarrollado por Adobe.",
+    "type": "tech"
+  },
+
+  {
+    "name": "jorge",
+    "description": "master en programación.",
+    "type": "tech"
+  }
+]

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diccionario Técnico - Códigos HTTP y Términos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Diccionario Técnico</h1>
+            <p class="subtitle">Códigos HTTP y Términos de Programación</p>
+        </header>
+
+        <div class="search-box">
+            <input 
+                type="text" 
+                id="searchInput" 
+                placeholder="Buscar por código o término..."
+                autocomplete="off"
+            >
+            <button id="clearBtn" class="clear-btn" style="display: none;">×</button>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="http">Códigos HTTP</button>
+            <button class="filter-btn" data-filter="tech">Términos Técnicos</button>
+        </div>
+
+        <div class="stats">
+            <span id="resultCount">0 términos encontrados</span>
+        </div>
+
+        <div id="results" class="results"></div>
+
+        <footer>
+            <p>Proyecto estático para GitHub Pages | Total de términos: <span id="totalTerms">0</span></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
